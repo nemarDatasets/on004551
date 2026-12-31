@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iEEG on children during slow wave sleep\n",
-  "description": "This dataset contains intracranial EEG (iEEG) recordings from 114 children obtained during slow wave sleep. It was curated to accompany a manuscript by Sakakura et al. (in preparation), and electrode coordinates are provided in MNI305 space. Analysis code in Matlab is available from the authors' GitHub repository.",
+  "description": "This dataset contains intracranial EEG (iEEG) recordings from 114 children undergoing monitoring, acquired during slow wave sleep. Electrode locations are provided in the MNI305 (FreeSurfer fsaverage) coordinate system. The data were curated for a manuscript by Sakakura et al. and are accompanied by MATLAB analysis code for high-frequency oscillation analysis.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,9 @@
       "term": "high-frequency oscillations"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Sleep",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     }
   ],
   "related_identifiers": [
@@ -77,8 +77,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "37d763a159183285dde3b1c3ba4ad07127a4e4e3a9b2cfa817e8a174b44fd2ff"
+  "source_hash": "7ed62f1e77f0526abd88ccebbd846dd869b759c3b4b5bb1f76aee775058a5283"
 }
