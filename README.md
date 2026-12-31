@@ -23,7 +23,7 @@ electrodes.tsv is unchanged: it names the contacts (e.g. `A1`), while channel na
 
 ## Electrode locations (19 Oct 2026; revised 22 Oct 2026)
 
-Add coordsystem.json MNI305/mm next to 124 electrodes.tsv. Evidence: Wayne State (Asano/Kanno/Kochi) deposits use FreeSurfer-standard (MNI305/fsaverage) electrode coordinates; MNI305 is a millimetre space by definition. No OpenNeuro S3 version of this dataset ever held a coordsystem.json (all versions listed 2026-10-19). README: "The iEEG coordinate system employed in this dataset is MNI305." Paper PMC10575956 (Methods, MRI): "normalize the electrode locations to the standardized FSaverage brain surface".
+Add coordsystem.json fsaverage/mm (the authors' term: MNI305), files computed by NEMAR (ieeg_geometry 0.1.0), next to 124 electrodes.tsv. Evidence: Wayne State (Asano/Kanno/Kochi) deposits use FreeSurfer-standard (MNI305/fsaverage) electrode coordinates; MNI305 is a millimetre space by definition. No OpenNeuro S3 version of this dataset ever held a coordsystem.json (all versions listed 2026-10-19). README: "The iEEG coordinate system employed in this dataset is MNI305." Paper PMC10575956 (Methods, MRI): "normalize the electrode locations to the standardized FSaverage brain surface".
 
 Primary source: this dataset's own README (line 6 of README.md on main, nemarDatasets/on004551@c4c035f6), quoted above.
 
